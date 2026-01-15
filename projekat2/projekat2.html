@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="bs">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Lov na krugove</title>
+        <link rel="stylesheet" href="projekat2.css">
+    </head>
+    <body>
+        <canvas id="bgCanvas"></canvas>
+
+        <div id="loader">
+            <div class="spinner"></div>
+            <p>Učitavanje ...</p>
+        </div>
+
+        <div id="start-screen" style="display: none;">
+            <h1>Lov na krugove</h1>
+            <div class="rules">
+                <p><strong>Pravila:</strong> Upravljaj svojim krugom strelicama na tastaturi.</p>
+                <p>Jedi manje krugove da narasteš.</p>
+                <p>Zlatni krug je tvoj.</p>
+                <p>Na svako 30s možeš da ubiješ više od jednog kruga koji je veći od tebe.</p>
+                <p>Bježi od većih krugova. Sudar s njima je kraj !</p>
+            </div>
+            <button id="start-btn">Započni igru</button>
+        </div>
+
+        <div id="game-over" style="display: none;">
+            <h1>KRAJ IGRE! </h1>
+            <p>Tvoj krug je narastao do veličine : <span id="final-score">0</span></p>
+            <button id="replay-btn">Pokušaj ponovo</button>
+        </div>
+
+        <div id="game-ui" style="display: none;">
+            <div class="top-nav">
+                <div class="stats-left">
+                    <p>Veličina: <span id="score">20</span></p>
+                    <div class="stat-item">Vrijeme: <span id="timer">00:00</span></div>
+                </div>
+            <div class="button-group">
+                <button id="powerup-btn" class="ui-btn" disabled>💥 Press space in 15s</button>
+                <button id="sound-btn" class="ui-btn">🔊</button>
+                <button id="pause-btn" class="ui-btn">⏸</button>
+                <button id="restart-btn" class="ui-btn">↻</button>
+            </div>
+            </div>
+
+        </div>
+      
+
+        <div id="super-time-card" style="display: none;">
+             <h1 class="shake">SUPER TIME!</h1>
+             <p>Možeš jesti SVE 5 sekundi!</p>
+             <div id="super-countdown">5</div>
+        </div>
+        <div id="hunter-warning-card" class="hunter-card" style="display: none;">
+    <div class="hunter-content">
+        <h2 class="glitch">WARNING</h2>
+        <p>HUNTER IS COMING</p>
+        <div class="scary-line"></div>
+    </div>
+</div>
+        
+
+        <canvas id="gameCanvas"></canvas>
+        <script src="projekat2.js"></script>
+
+    </body>
+</html>
